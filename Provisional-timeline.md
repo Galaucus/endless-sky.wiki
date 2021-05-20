@@ -8,7 +8,7 @@
 
 * 2452: With Betelgeuse shipyards threatened by Alpha incursions ranging through the territory of the Federation of Autonomous Worlds, the Republic senate approves unilateral annexation of these planets as an emergency measure. Although this forces troops away from the front lines against the Alphas, a swift and brutal invasion of the FAW provides enough security for a now-unharassed Betelgeuse shipyards to double down on production for the war effort. A treaty is forced upon the occupied worlds that promises them independence in ten years' time. A few anarchist colonies in the far, far north remain independent.
 
-* 2454: The Republic Senate passes a resolution to strip voting rights from felons. 
+* 2454: The Republic Senate passes a wartime emergency resolution to strip voting rights from felons. 
 
 * 2456: Protest without a permit is classified as a felony upon specially designated "critical industrial zone" planets, most of these planets lying in the former territory of the Federation of Autonomous Worlds.
 
