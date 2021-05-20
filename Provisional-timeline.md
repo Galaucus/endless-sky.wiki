@@ -10,7 +10,7 @@
 
 * 2454: The Republic Senate passes a wartime emergency resolution to strip voting rights from felons. 
 
-* 2456: Protest without a permit is classified as a felony upon specially designated "critical industrial zone" planets, most of these planets lying in the former territory of the Federation of Autonomous Worlds.
+* 2455: Protest without a permit is classified as a felony upon specially designated "critical industrial zone" planets, most of these planets lying in the former territory of the Federation of Autonomous Worlds.
 
 * 2462: The Treaty of Betelgeuse expires. Against all expectations, enfranchised citizens upon these planets vote to remain members of the Republic by a landslide.
 
