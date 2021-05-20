@@ -14,6 +14,6 @@
 
 * 2462: The Treaty of Betelgeuse expires. Against all expectations, enfranchised citizens upon these planets vote to remain members of the Republic by a landslide.
 
-* 2532: With new terraforming technology available, the Utopia project is cancelled as it is no longer a worthwhile investment. Executives and supply lines are pulled out, while workers and private security are effectively abandoned among unfinished colonial infrastructure. Security teams band together to seize control of the region, instituting their chiefs as feudal lords.
+* 2532: With new terraforming technology available, the Utopia project is cancelled as it is no longer a worthwhile investment. Executives and supply lines are pulled out, while workers and private security are effectively abandoned among unfinished colonial infrastructure. Security teams band together to seize control of the region, instituting their chiefs as feudal lords. The worker population is effectively enslaved.
 
 
