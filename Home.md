@@ -1,1 +1,1 @@
-Welcome to the endless-sky wiki!
+Check the sidebar for pages.
